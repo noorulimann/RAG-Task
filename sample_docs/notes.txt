@@ -1,0 +1,17 @@
+RAG Chatbot Sample Document
+
+Project: Document Q&A Assistant
+Author: Demo Team
+Year: 2025
+
+Overview:
+This application lets users upload documents and ask questions. Answers are generated
+using retrieved text chunks combined with a local language model.
+
+Key features:
+- Supports PDF, DOCX, and TXT uploads
+- Stores embeddings in ChromaDB
+- Maintains chat history for follow-up questions
+- Uses Ollama for both embeddings and chat completion
+
+Contact: support@example.com

@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document Chat</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <header class="brand">
+        <h1>Document Chat</h1>
+        <p class="tagline">RAG chatbot over your files</p>
+      </header>
+
+      <section class="panel">
+        <h2>Upload</h2>
+        <p class="hint">PDF, DOCX, or TXT</p>
+        <label class="dropzone" id="dropzone">
+          <input type="file" id="file-input" accept=".pdf,.docx,.txt" multiple hidden>
+          <span id="drop-label">Drop files here or click to browse</span>
+        </label>
+        <ul id="file-list" class="file-list"></ul>
+        <button type="button" id="upload-btn" class="btn primary" disabled>Index documents</button>
+        <p id="upload-status" class="status" aria-live="polite"></p>
+      </section>
+
+      <button type="button" id="new-session-btn" class="btn ghost">New session</button>
+    </aside>
+
+    <main class="chat">
+      <div id="messages" class="messages">
+        <div class="empty-state" id="empty-state">
+          <p>Upload a document, then ask a question.</p>
+        </div>
+      </div>
+
+      <form id="chat-form" class="composer">
+        <textarea
+          id="message-input"
+          rows="2"
+          placeholder="Ask a question about your documents…"
+          autocomplete="off"
+        ></textarea>
+        <button type="submit" class="btn primary" id="send-btn" disabled>Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+pydantic-settings>=2.6.0
+
+langchain>=0.3.14
+langchain-core>=0.3.28
+langchain-community>=0.3.14
+langchain-chroma>=0.2.0
+langchain-ollama>=0.2.2
+langchain-text-splitters>=0.3.4
+
+chromadb>=0.5.23
+pypdf>=5.1.0
+docx2txt>=0.8
